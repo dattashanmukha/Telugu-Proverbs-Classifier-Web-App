@@ -1,0 +1,10 @@
+README.md
+license
+pyproject.toml
+src/AI_Project_Streamlit.egg-info/PKG-INFO
+src/AI_Project_Streamlit.egg-info/SOURCES.txt
+src/AI_Project_Streamlit.egg-info/dependency_links.txt
+src/AI_Project_Streamlit.egg-info/requires.txt
+src/AI_Project_Streamlit.egg-info/top_level.txt
+src/ai_project_streamlit/ai_classifier.py
+src/ai_project_streamlit/app.py

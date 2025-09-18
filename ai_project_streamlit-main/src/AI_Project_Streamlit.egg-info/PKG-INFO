@@ -1,0 +1,130 @@
+Metadata-Version: 2.4
+Name: AI-Project-Streamlit
+Version: 0.1.0
+Summary: An AI-powered application for preserving and sharing Telugu proverbs and their meanings.
+Author-email: Vydyula Shanmukha Datta <dattaatreya999@gmail.com>
+Project-URL: Homepage, https://code.swecha.org/Rishiraj/ai_project_streamlit
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: license
+Requires-Dist: altair==5.5.0
+Requires-Dist: attrs==25.3.0
+Requires-Dist: blinker==1.9.0
+Requires-Dist: cachetools==6.1.0
+Requires-Dist: certifi==2025.7.14
+Requires-Dist: charset-normalizer==3.4.2
+Requires-Dist: click==8.1.8
+Requires-Dist: filelock==3.18.0
+Requires-Dist: fsspec==2025.7.0
+Requires-Dist: gitdb==4.0.12
+Requires-Dist: gitpython==3.1.45
+Requires-Dist: hf-xet==1.1.5
+Requires-Dist: huggingface-hub==0.34.1
+Requires-Dist: idna==3.10
+Requires-Dist: jinja2==3.1.6
+Requires-Dist: jsonschema==4.25.0
+Requires-Dist: jsonschema-specifications==2025.4.1
+Requires-Dist: markupsafe==3.0.2
+Requires-Dist: mpmath==1.3.0
+Requires-Dist: narwhals==1.48.1
+Requires-Dist: networkx==3.2.1
+Requires-Dist: numpy==2.0.2
+Requires-Dist: packaging==25.0
+Requires-Dist: pandas==2.3.1
+Requires-Dist: pillow==11.3.0
+Requires-Dist: protobuf==6.31.1
+Requires-Dist: pyarrow==21.0.0
+Requires-Dist: pydeck==0.9.1
+Requires-Dist: python-dateutil==2.9.0.post0
+Requires-Dist: pytz==2025.2
+Requires-Dist: pyyaml==6.0.2
+Requires-Dist: referencing==0.36.2
+Requires-Dist: regex==2024.11.6
+Requires-Dist: requests==2.32.4
+Requires-Dist: rpds-py==0.26.0
+Requires-Dist: safetensors==0.5.3
+Requires-Dist: sentencepiece==0.2.0
+Requires-Dist: six==1.17.0
+Requires-Dist: smmap==5.0.2
+Requires-Dist: streamlit==1.47.1
+Requires-Dist: sympy==1.14.0
+Requires-Dist: tenacity==9.1.2
+Requires-Dist: tiktoken==0.9.0
+Requires-Dist: tokenizers==0.15.2
+Requires-Dist: toml==0.10.2
+Requires-Dist: torch==2.7.1
+Requires-Dist: tornado==6.5.1
+Requires-Dist: tqdm==4.67.1
+Requires-Dist: transformers==4.35.2
+Requires-Dist: typing-extensions==4.14.1
+Requires-Dist: tzdata==2025.2
+Requires-Dist: urllib3==2.5.0
+Dynamic: license-file
+
+తెలుగు సామెతల ఖజానా (Telugu Proverbs Treasury) 📜
+Welcome to the official repository for the Telugu Proverbs Treasury, an open-source, AI-powered application built to preserve and share the rich cultural wisdom of Telugu proverbs (సామెతలు).
+
+This project was developed as part of the viswam.ai internship program. Our core mission is to build a high-quality, community-driven corpus of Telugu language data that can be used to train more culturally aware AI models.
+
+✨ Features
+Crowdsourced Corpus: Allows any user to submit a Telugu proverb, its meaning, and its context.
+
+Public Gallery: Displays all submitted proverbs in a beautiful, modern interface for everyone to read and enjoy.
+
+AI-Powered Classification: Automatically categorizes each proverb by theme (e.g., Family, Morality, Wisdom) using a zero-shot classification model.
+
+Accessible & Lightweight: Designed to be fast and responsive, even on low-bandwidth internet connections.
+
+🛠️ Tech Stack
+Frontend: Streamlit
+
+Backend & AI: Python, Hugging Face Transformers
+
+Database: MongoDB Atlas
+
+Deployment: Hugging Face Spaces
+
+🚀 Getting Started
+Follow these instructions to set up and run the project locally on your machine.
+
+Prerequisites
+Python 3.9+
+
+A free MongoDB Atlas account
+
+Installation
+Clone the repository:
+
+git clone https://github.com/your-repo
+cd [repository-folder-name]
+
+Install the required packages:
+
+pip install -r requirements.txt
+
+Set up your secrets:
+
+Create a folder named .streamlit in the project's root directory.
+
+Inside that folder, create a file named secrets.toml.
+
+Add your MongoDB connection string to the file like this:
+
+# .streamlit/secrets.toml
+MONGO_URI = "your_mongodb_connection_string_goes_here"
+
+Running the Application
+Once the installation is complete, run the following command in your terminal:
+
+streamlit run app.py
+
+Your browser should automatically open to the application's local address.
+
+🤝 Contributing
+We welcome contributions from the community! Whether it's reporting a bug, suggesting a new feature, or submitting a code change, your help is greatly appreciated. Please read our CONTRIBUTING.md file for details on how to get started.
+
+📄 License
+This project is licensed under the MIT License. See the LICENSE file for more details.
